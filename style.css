@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  color: #222;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+}
+
+a {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2 {
+  color: rgb(114, 5, 90);
+}
+
+button {
+  cursor: pointer;
+  background-color: rgb(240, 226, 33);
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #222;
+  font-weight: bold;
+  border-width: 0;
+  border-bottom: 4px solid yellowgreen;
+}
+
+button:hover {
+  background-color: yellow;
+}
+
+button:active {
+  border-width: 0;
+  margin-top: 4px;
+  background-color: rgb(255, 238, 2);
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 16px;
+}
+
+.personal-details,
+.technical-information {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.personal-details {
+  background-color: lightblue;
+}
+
+.personal-details .picture {
+  object-fit: cover;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+.technical-information {
+  background-color: lightcoral; /* Exemplo de cor */
+}
+
+.technical-information .courses {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.technical-information .courses .course {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.technical-information .courses .course img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.technical-information .courses .course p {
+  margin: 0;
+}
